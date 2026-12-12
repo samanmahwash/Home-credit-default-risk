@@ -1,0 +1,8 @@
+data/*
+!data/README.txt
+artifacts/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+reports/submission.csv
+.DS_Store
