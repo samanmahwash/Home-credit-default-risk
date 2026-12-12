@@ -1,0 +1,8 @@
+metric,value
+valid_min_pred,-0.16556068348731787
+valid_max_pred,0.39768053730953545
+valid_below_0_%,11.845556832224077
+valid_above_1_%,0.0
+BreuschPagan_LM(fitted),14119.921000762895
+BP_p_value,0.0
+valid_AUC,0.7474647260254801
