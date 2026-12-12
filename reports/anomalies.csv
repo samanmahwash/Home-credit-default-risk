@@ -1,0 +1,8 @@
+check,count_or_value,action
+DAYS_EMPLOYED == 365243,55374,"flag DAYS_EMPLOYED_ANOM, set NaN"
+CODE_GENDER == XNA,4,set NaN (mode imputed in pipeline)
+ORGANIZATION_TYPE == XNA,55374,relabel Not_Employed
+NAME_FAMILY_STATUS == Unknown,2,set NaN
+Negative DAYS_* columns,5,converted to positive years
+REGION_RATING_CLIENT_W_CITY < 0 (test file),1,set NaN
+AMT_INCOME_TOTAL maximum,117000000,log1p + winsorise (linear models)
